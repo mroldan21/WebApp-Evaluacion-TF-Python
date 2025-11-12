@@ -2,7 +2,7 @@
 $host = 'localhost';
 $dbname = 'prog2_tfpython';
 $user = 'usuario_unlar';
-$pass = 'Cachifor123Ñ';
+$pass = '';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $user, $pass);
